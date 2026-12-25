@@ -68,10 +68,6 @@ Key attributes include:
 - Customer type and monthly charges analysis.
 - Interactive charts and visualizations.
 
-## Dashboard Preview
-
-![Customer Churn Analysis Dashboard](Dashboard.png)
-
 ## Business Applications
 
 - Customer retention strategy development.
