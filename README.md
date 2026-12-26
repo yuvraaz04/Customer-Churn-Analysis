@@ -23,10 +23,9 @@ The interactive dashboard provides business insights to support customer retenti
 | Power Query Editor | Data cleaning and transformation |
 | DAX | Calculated measures and KPI calculations |
 
+## Dashboard
 
-## Screenshots
-
-![Dashboard](file:///Users/yuvii/Desktop/Screenshot%202026-12-26%20at%2012.47.38%E2%80%AFPM.png)
+![Churn Dashboard](https://github.com/user-attachments/assets/0b384ca0-5df2-4c7e-baeb-09696f59250b)
 
 ## Dataset Description
 
