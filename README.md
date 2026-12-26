@@ -23,6 +23,11 @@ The interactive dashboard provides business insights to support customer retenti
 | Power Query Editor | Data cleaning and transformation |
 | DAX | Calculated measures and KPI calculations |
 
+
+## Screenshots
+
+![Dashboard](file:///Users/yuvii/Desktop/Screenshot%202026-12-26%20at%2012.47.38%E2%80%AFPM.png)
+
 ## Dataset Description
 
 The project uses a telecom customer churn dataset containing customer information, service details, billing information, and churn status.
@@ -107,4 +112,3 @@ The Customer Churn Analysis Dashboard demonstrates how Power BI can transform ra
 
 
 
-If you find this project useful, consider giving this repository a star.
